@@ -22,7 +22,7 @@ Gem::Specification.new do |gem|
   gem.add_dependency 'faraday_middleware', '~> 0.14'
   gem.add_dependency 'fastimage', '~> 2.2.7'
   gem.add_dependency 'nesty', '~> 1.0.2'
-  gem.add_dependency 'nokogiri', '~> 1.11.7'
+  gem.add_dependency 'nokogiri', '~> 1.16'
 
   gem.add_development_dependency 'awesome_print', '~> 1.8.0'
   gem.add_development_dependency 'pry', '~> 0.12.2'
